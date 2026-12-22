@@ -73,7 +73,7 @@ class OpenAIConfig:
     temperature: float = _float("LLM_TEMPERATURE", 0.55)
     router_model: str = _str("ROUTER_LLM_MODEL", "gpt-4.1-mini")
     router_temperature: float = _float("ROUTER_LLM_TEMPERATURE", 0.3)
-    post_call_model: str = _str("POST_CALL_ANALYSIS_MODEL", "gpt-5-mini")
+    post_call_model: str = _str("POST_CALL_ANALYSIS_MODEL", "gpt-5.4-mini")
 
 
 @dataclass(frozen=True)
